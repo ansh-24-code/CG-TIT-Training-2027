@@ -9,24 +9,22 @@ public class room_tarrif {
 
         System.out.print("enter number of night:");
         int nights = sc.nextInt();
-
-        System.out.print("peak season? (true or false): ");
+        System.out.print("peak season? (true or false):");
         boolean peak = sc.nextBoolean();
-
-        System.out.print("weekend? (true or false): ");
+        System.out.print("weekend?(true or false):");
         boolean weekend = sc.nextBoolean();
 
-        System.out.print(" include breakfast? (true orfalse): ");
+        System.out.print(" include breakfast?(true orfalse): ");
         boolean breakfast = sc.nextBoolean();
         double baserate;
-        switch (room) {
+        switch(room){
             case 'S': baserate = 2500;
                 break;
-            case 'D':baserate = 4000;
+            case 'D':baserate =4000;
                 break;
             case 'U':baserate = 7000;
                 break;
-            default:System.out.println("invalid room");
+            default:System.out.println("no room");
                 return;
         }
         double nightlyrate = baserate;
@@ -42,7 +40,7 @@ public class room_tarrif {
         }
         double total = nightlyrate * nights;
         System.out.println("nightly rate :"+ nightlyrate);
-        System.out.printf("3-night total: "+ total);
+        System.out.printf("all-night total:"+ total);
 
         
     }
