@@ -6,7 +6,7 @@ public static void calculateChange(int change) {
 
         for (int i = 0; i < rupees.length; i++) {
             int count = change / rupees[i];
-
+ 
             if (count > 0) {
                 System.out.print(rupees[i] + "x" + count + " | ");
             }
