@@ -6,7 +6,6 @@ public class SaddlePoint {
             {9, 11, 13},
             {15, 16, 17}
         };
-
         int n = 3;
         boolean found = false;
 
